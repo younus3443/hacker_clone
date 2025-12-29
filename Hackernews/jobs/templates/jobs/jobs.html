@@ -1,0 +1,36 @@
+{% extends "home.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/jobs.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<ol class="submissions">
+{% for job in jobs %}
+  <li class="submission">
+    <a href="{{ job.url|default:'#' }}">{{ job.title }}</a>
+    {% if job.domain %}
+      <span class="domain">({{ job.domain }})</span>
+    {% endif %}
+    <br>
+    <small>Posted {{ job.created_at|timesince }} ago</small>
+    {% if job.text %}
+      <p>{{ job.text }}</p>
+    {% endif %}
+  </li>
+{% empty %}
+  <p>No job postings yet.</p>
+{% endfor %}
+</ol>
+
+{% endblock %}
+
+{% if next_page %}
+<div class="more-container">
+  <a class="more-link" href="?page={{ next_page }}">
+    More
+  </a>
+</div>
+{% endif %}

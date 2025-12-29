@@ -1,0 +1,65 @@
+/* Page background (light orange like HN) */
+body {
+  background-color: #fff7ec; /* very light orange */
+}
+
+/* Profile container */
+.profile-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 20px 25px;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 14px;
+  color: #000;
+  background-color: #cacac8; /* classic HN content bg */
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Username */
+.username {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #0e0805; /* Hacker News orange */
+}
+
+/* Info rows */
+.profile-info {
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.profile-info p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.profile-info span {
+  font-weight: bold;
+  color: #000;
+  width: 80px;
+  display: inline-block;
+}
+
+/* About section */
+.profile-about {
+  margin-top: 20px;
+}
+
+.profile-about h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #555;
+  text-transform: lowercase;
+}
+
+.profile-about p {
+  background-color: #fffaf3; /* soft light orange */
+  padding: 12px;
+  border-radius: 4px;
+  line-height: 1.6;
+  color: #333;
+  border: 1px solid #f0e2d0;
+}

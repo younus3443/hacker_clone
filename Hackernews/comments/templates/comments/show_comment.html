@@ -1,0 +1,36 @@
+{% extends "home.html" %}
+{% load static %}
+
+{% block title %}Comments{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/comments.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="comments-list">
+  {% for comment in comments %}
+    <div class="comment">
+
+      <div class="comment-header">
+        <a class="vote-arrow" href="{% url 'upvote' comment.id %}">▲</a>
+        {{ comment.author.username }}
+        {{ comment.created_at|timesince }} ago |
+        on:
+        <a href="{% url 'item' comment.submission.id %}">
+          {{ comment.submission.title }}
+        </a>
+      </div>
+
+      <div class="comment-body">
+        {{ comment.text }}
+      </div>
+
+    </div>
+  {% empty %}
+    <p>No comments yet.</p>
+  {% endfor %}
+</div>
+
+{% endblock %}

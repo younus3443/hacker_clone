@@ -1,0 +1,136 @@
+/* jobs.css */
+
+
+.submission {
+  font-family: Verdana,Tahoma, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  margin-top: 12px;
+  margin-left: -20px;
+  
+}
+
+.submission a {
+  color: #000;
+  
+  text-decoration: none;
+}
+
+.submission a:hover {
+  text-decoration: underline;
+}
+
+.submission small {
+  color: #828282;
+  font-size: 10px;
+}
+
+.submission p {
+  margin: 2px 0 5px 0;
+  font-size: 12px;
+  color: #333;
+}
+
+/* Optional: separate domain in parentheses */
+.submission .domain {
+  color: #828282;
+  font-size: 10px;
+}
+
+.more-container {
+  margin: 10px 0 20px 40px;
+}
+
+.more-link {
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.more-link:hover {
+  text-decoration: underline;
+}
+
+/* Page background */
+body {
+  background-color: #fff7ec; /* light orange */
+}
+
+/* Form container */
+.job-form-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 20px 25px;
+  background-color: #cacac8; /* HN content background */
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  font-family: Verdana,sans-serif;
+  font-size: 14px;
+}
+
+/* Heading */
+.job-form-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #ff6600; /* HN orange */
+}
+
+/* Labels */
+.job-form-container label {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs & textarea */
+.job-form-container input[type="text"],
+.job-form-container input[type="url"],
+.job-form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+/* Focus state */
+.job-form-container input:focus,
+.job-form-container textarea:focus {
+  outline: none;
+  border-color: #ff6600;
+  box-shadow: 0 0 0 1px rgba(255, 102, 0, 0.3);
+}
+
+/* Textarea */
+.job-form-container textarea {
+  resize: vertical;
+}
+
+/* Submit button */
+.job-form-container button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #ff6600;
+  border: none;
+  border-radius: 4px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Button hover */
+.job-form-container button:hover {
+  background-color: #e65c00;
+}
+
+/* Error message */
+.job-form-container .error {
+  color: red;
+  margin-bottom: 15px;
+}
+
+
